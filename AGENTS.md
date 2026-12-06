@@ -64,6 +64,10 @@ content check with warnings -- that is the state this repository is in, not a br
 - **The console's `h()` wants `on: { click: handler }`.** Written as `onclick:`, the
   function goes through `setAttribute`, which stringifies it into an invalid handler: the
   button renders and does nothing.
+- **`Element.append()` prints a null child as the word "null".** `h()` and `mount()` skip
+  `null` and `false`; a node built up after its handlers are wired -- `entryRow` does this --
+  has to go through `mount()` for the same leniency. Passing a conditional child to `append()`
+  renders "null" under every entry, which is what a build's absent `provenance` looked like.
 - **LF, always.** Some checkouts run with `core.autocrlf` on, so write files with
   `newline="\n"` or `ruff format --check` will disagree with what you committed.
 - **A version carries its stream.** `2026.1009.0-g0v0` belongs in `changelog/g0v0/`, and
