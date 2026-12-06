@@ -130,6 +130,8 @@
   .entry .title-input { font-size: 14px; }
   .entry .message { margin-top: 6px; min-height: 52px; resize: vertical; }
   .entry .url { margin-top: 6px; font-size: 12px; }
+  .entry .author { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 8px; margin-top: 6px; }
+  .entry .author input { font-size: 12px; }
   .provenance { margin-top: 6px; font-size: 11px; color: var(--muted); word-break: break-all; }
 
   .checks { font-size: 12px; }
@@ -621,6 +623,26 @@ function entryRow(item, index, items, { repaint, dirty }) {
   const url = h("input", { type: "text", class: "url", placeholder: "URL", value: entry.url || "" });
   url.addEventListener("input", () => { entry.url = url.value.trim() || undefined; touch(); });
 
+  // The author is a nested object the entry may not have, so an emptied box removes the key
+  // rather than leaving "" there -- the schema refuses an empty string, and an object with no
+  // keys at all. The osu! fields are not shown, so they are left as read.
+  const author = entry.github_user || {};
+  const setAuthor = (key, value) => {
+    const user = entry.github_user || (entry.github_user = {});
+    if (value) user[key] = value; else delete user[key];
+    if (!Object.keys(user).length) delete entry.github_user;
+    touch();
+  };
+  const authorName = h("input", { type: "text", class: "author-name",
+    placeholder: "display name", value: author.display_name || "" });
+  authorName.addEventListener("input", () => setAuthor("display_name", authorName.value.trim()));
+  const authorUsername = h("input", { type: "text", class: "author-username",
+    placeholder: "github login", value: author.github_username || "" });
+  authorUsername.addEventListener("input", () => setAuthor("github_username", authorUsername.value.trim()));
+  const authorUrl = h("input", { type: "text", class: "author-url",
+    placeholder: "https://github.com/…", value: author.github_url || "" });
+  authorUrl.addEventListener("input", () => setAuthor("github_url", authorUrl.value.trim()));
+
   const provenance = item.provenance || {};
   const origin = [provenance.source, provenance.repository, provenance.pull_request ? "#" + provenance.pull_request : null,
                   provenance.commit ? provenance.commit.slice(0, 8) : null, provenance.author]
@@ -639,6 +661,10 @@ function entryRow(item, index, items, { repaint, dirty }) {
     title,
     message,
     url,
+    h("div", { class: "author" },
+      h("div", { class: "field" }, h("label", {}, "author"), authorName),
+      h("div", { class: "field" }, h("label", {}, "username"), authorUsername),
+      h("div", { class: "field" }, h("label", {}, "profile link"), authorUrl)),
     origin ? h("div", { class: "provenance" }, origin) : null);
   return row;
 }
