@@ -1,0 +1,85 @@
+{
+  "$schema": "../build.schema.json",
+  "version": "2026.1205.0-web",
+  "id": 202612052,
+  "entries": [
+    {
+      "type": "fix",
+      "category": "Website",
+      "title": "Rebuild the interface on shared design tokens and primitives",
+      "message": "Buttons, forms, cards, tabs, page headers and loading indicators come from one set of primitives, and the navigation, menus, authentication pages, rankings, settings, teams and beatmap pages share the same design language.\n\nA lot of changes were made based on this, too many to list in a changelog. Give us feedback about the new design!",
+      "url": "https://github.com/g0v0-team/gusou-lazer-web/pull/34",
+      "repository": "g0v0-team/gusou-lazer-web",
+      "github_pull_request_id": 34,
+      "major": true,
+      "github_user": {
+        "display_name": "CloneWith",
+        "github_username": "CloneWith",
+        "github_url": "https://github.com/CloneWith"
+      }
+    },
+    {
+      "type": "add",
+      "category": "Website",
+      "title": "Redesign the profile and settings pages",
+      "message": "Profile cards are rebuilt from the shared primitives, with a custom style button, an avatar hover card, a chat button and a friend status indicator. The profile colour picker saves on apply, and device management has a new design.",
+      "repository": "g0v0-team/gusou-lazer-web",
+      "major": true,
+      "github_user": {
+        "display_name": "CloneWith",
+        "github_username": "CloneWith",
+        "github_url": "https://github.com/CloneWith"
+      }
+    },
+    {
+      "type": "add",
+      "category": "Website",
+      "title": "Add a message centre and rework chat",
+      "message": "We think the message centre as an **overlay** is better than that as a **single page**. And we also redesigned the chat experience: channel lists, notification cards and stability handling. Now the chat feature should be able to work again.",
+      "repository": "g0v0-team/gusou-lazer-web",
+      "major": true,
+      "github_user": {
+        "display_name": "CloneWith",
+        "github_username": "CloneWith",
+        "github_url": "https://github.com/CloneWith"
+      }
+    },
+    {
+      "type": "fix",
+      "category": "Website",
+      "title": "Consider backend's BBCode checks in profile editor",
+      "message": "The backend has a few of exclusive rules that the frontend has never checked against.",
+      "repository": "g0v0-team/gusou-lazer-web",
+      "github_user": {
+        "display_name": "CloneWith",
+        "github_username": "CloneWith",
+        "github_url": "https://github.com/CloneWith"
+      }
+    },
+    {
+      "type": "fix",
+      "category": "Website",
+      "title": "Move team rankings into the rankings page",
+      "repository": "g0v0-team/gusou-lazer-web",
+      "github_user": {
+        "display_name": "CloneWith",
+        "github_username": "CloneWith",
+        "github_url": "https://github.com/CloneWith"
+      }
+    },
+    {
+      "type": "fix",
+      "category": "Documentation",
+      "title": "Project refactor and CI improvements",
+      "message": "This resolved vite's warnings about image reference. Also moved some articles and images, and added a workflow to do TS checks.",
+      "url": "https://github.com/g0v0-team/g0v0-docs/pull/4",
+      "repository": "g0v0-team/g0v0-docs",
+      "github_pull_request_id": 4,
+      "github_user": {
+        "display_name": "CloneWith",
+        "github_username": "CloneWith",
+        "github_url": "https://github.com/CloneWith"
+      }
+    }
+  ]
+}

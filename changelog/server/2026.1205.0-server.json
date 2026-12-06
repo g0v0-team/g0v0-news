@@ -1,0 +1,44 @@
+{
+  "$schema": "../build.schema.json",
+  "version": "2026.1205.0-server",
+  "id": 202612051,
+  "entries": [
+    {
+      "type": "fix",
+      "category": "Realtime",
+      "title": "Return the message length limit in the message DTO",
+      "message": "Clients that do not send acknowledgements constantly are handled, and the limit configured for a channel now applies to public channels as well.",
+      "url": "https://github.com/g0v0-team/g0v0.Server.Realtime/pull/6",
+      "repository": "g0v0-team/g0v0.Server.Realtime",
+      "github_pull_request_id": 6,
+      "github_user": {
+        "display_name": "CloneWith",
+        "github_username": "CloneWith",
+        "github_url": "https://github.com/CloneWith"
+      }
+    },
+    {
+      "type": "add",
+      "category": "Performance Server",
+      "title": "Unify upstream and mod-specific performance calculation",
+      "repository": "g0v0-team/osu-performance-server",
+      "major": true,
+      "github_user": {
+        "display_name": "MingxuanGame",
+        "github_username": "MingxuanGame",
+        "github_url": "https://github.com/MingxuanGame"
+      }
+    },
+    {
+      "type": "fix",
+      "category": "Backend",
+      "title": "Avoid duplicate writes to the configuration cache",
+      "repository": "g0v0-team/g0v0.Server.Common",
+      "github_user": {
+        "display_name": "CloneWith",
+        "github_username": "CloneWith",
+        "github_url": "https://github.com/CloneWith"
+      }
+    }
+  ]
+}

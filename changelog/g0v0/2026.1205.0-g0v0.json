@@ -1,0 +1,252 @@
+{
+  "$schema": "../build.schema.json",
+  "version": "2026.1205.0-g0v0",
+  "id": 202612050,
+  "entries": [
+    {
+      "type": "add",
+      "category": "UI",
+      "title": "Add stable-style UI",
+      "message": "Including main menu, notifications, the whole song select, result screen, gameplay, as well as the FPS counter. They can be changed from the settings overlay.",
+      "repository": "g0v0-team/g0v0",
+      "github_pull_request_id": 46,
+      "major": true,
+      "github_user": {
+        "display_name": "telecomadm1145",
+        "github_username": "telecomadm1145",
+        "github_url": "https://github.com/telecomadm1145"
+      }
+    },
+    {
+      "type": "add",
+      "category": "Gameplay",
+      "title": "Render sliders and spinners as stable does",
+      "repository": "g0v0-team/g0v0",
+      "github_pull_request_id": 43,
+      "github_user": {
+        "display_name": "telecomadm1145",
+        "github_username": "telecomadm1145",
+        "github_url": "https://github.com/telecomadm1145"
+      }
+    },
+    {
+      "type": "add",
+      "category": "Gameplay",
+      "title": "Recording, streaming and \"Export as video\" support",
+      "message": "Live capture and offline export are driven by ffmpeg, or by Media Foundation on Windows.\n\nExport is offered from the results screen, the leaderboard's context menu and the legacy song select.",
+      "repository": "g0v0-team/g0v0",
+      "github_pull_request_id": 47,
+      "major": true,
+      "github_user": {
+        "display_name": "telecomadm1145",
+        "github_username": "telecomadm1145",
+        "github_url": "https://github.com/telecomadm1145"
+      }
+    },
+    {
+      "type": "add",
+      "category": "Editor",
+      "title": "Add hitsounding editor",
+      "message": "A five-track sample timeline in the beatmap editor: add and edit sample points and their volume, select and move them with shortcuts, audition sounds, and browse a sample gallery.",
+      "url": "https://github.com/g0v0-team/g0v0/pull/21",
+      "repository": "g0v0-team/g0v0",
+      "github_pull_request_id": 21,
+      "major": true,
+      "github_user": {
+        "display_name": "chenjintang-shrimp",
+        "github_username": "chenjintang-shrimp",
+        "github_url": "https://github.com/chenjintang-shrimp"
+      }
+    },
+    {
+      "type": "add",
+      "category": "UI",
+      "title": "Add screenshot management overlay",
+      "message": "This serves as a hidden overlay in the top bar. You can view all uploaded screenshots and their hit counts, copy links and delete them.",
+      "url": "https://github.com/g0v0-team/g0v0/pull/34",
+      "repository": "g0v0-team/g0v0",
+      "github_pull_request_id": 34,
+      "github_user": {
+        "display_name": "CloneWith",
+        "github_username": "CloneWith",
+        "github_url": "https://github.com/CloneWith"
+      }
+    },
+    {
+      "type": "add",
+      "category": "UI",
+      "title": "Add background editor overlay and pinned seasonal backgrounds",
+      "message": "Hold the right mouse button on the main menu to open the background editor: pick a skin, a beatmap or a seasonal background, pin one so it always shows, and export the current background as a PNG.",
+      "url": "https://github.com/g0v0-team/g0v0/pull/33",
+      "repository": "g0v0-team/g0v0",
+      "github_pull_request_id": 33,
+      "major": true,
+      "github_user": {
+        "display_name": "CloneWith",
+        "github_username": "CloneWith",
+        "github_url": "https://github.com/CloneWith"
+      }
+    },
+    {
+      "type": "add",
+      "category": "UI",
+      "title": "Add beatmap-based custom theme music",
+      "message": "Any beatmapset can supply the menu music instead of a random theme, optionally starting from the beatmap's preview point. The choice is applied on the next launch.",
+      "url": "https://github.com/g0v0-team/g0v0/pull/26",
+      "repository": "g0v0-team/g0v0",
+      "github_pull_request_id": 26,
+      "major": true,
+      "github_user": {
+        "display_name": "CloneWith",
+        "github_username": "CloneWith",
+        "github_url": "https://github.com/CloneWith"
+      }
+    },
+    {
+      "type": "add",
+      "category": "UI",
+      "title": "Import from another lazer installation in the setup wizard",
+      "message": "Now you can choose to import from stable or lazer installations in the wizard.",
+      "url": "https://github.com/g0v0-team/g0v0/pull/35",
+      "repository": "g0v0-team/g0v0",
+      "github_pull_request_id": 35,
+      "major": true,
+      "github_user": {
+        "display_name": "CloneWith",
+        "github_username": "CloneWith",
+        "github_url": "https://github.com/CloneWith"
+      }
+    },
+    {
+      "type": "add",
+      "category": "UI",
+      "title": "Use Figtree as default UI font",
+      "message": "This should look better than the monospace font.",
+      "repository": "g0v0-team/g0v0",
+      "github_pull_request_id": 64,
+      "github_user": {
+        "display_name": "telecomadm1145",
+        "github_username": "telecomadm1145",
+        "github_url": "https://github.com/telecomadm1145"
+      }
+    },
+    {
+      "type": "add",
+      "category": "Online",
+      "title": "Show a placeholder when online content cannot be loaded",
+      "message": "The beatmap, changelog, news, wiki, rankings and user search overlays now say why a request failed, offer to retry, and can copy the details for a report. A superseded request no longer replaces the results of a newer one.",
+      "url": "https://github.com/g0v0-team/g0v0/pull/23",
+      "repository": "g0v0-team/g0v0",
+      "github_pull_request_id": 23,
+      "github_user": {
+        "display_name": "CloneWith",
+        "github_username": "CloneWith",
+        "github_url": "https://github.com/CloneWith"
+      }
+    },
+    {
+      "type": "add",
+      "category": "Gameplay",
+      "title": "Block gameplay loading when a score cannot be submitted",
+      "message": "Instead of the annoying notification, the new popup will give you enough time to make a decision: to resolve the submitting issue first, or just to play locally.",
+      "url": "https://github.com/g0v0-team/g0v0/pull/24",
+      "repository": "g0v0-team/g0v0",
+      "github_pull_request_id": 24,
+      "github_user": {
+        "display_name": "CloneWith",
+        "github_username": "CloneWith",
+        "github_url": "https://github.com/CloneWith"
+      }
+    },
+    {
+      "type": "fix",
+      "category": "Gameplay",
+      "title": "Match stable's completion and replay overlay behaviour",
+      "repository": "g0v0-team/g0v0",
+      "github_pull_request_id": 50,
+      "github_user": {
+        "display_name": "telecomadm1145",
+        "github_username": "telecomadm1145",
+        "github_url": "https://github.com/telecomadm1145"
+      }
+    },
+    {
+      "type": "fix",
+      "category": "Audio",
+      "title": "Keep storyboard samples in sync with the gameplay clock",
+      "repository": "g0v0-team/g0v0",
+      "github_pull_request_id": 58,
+      "github_user": {
+        "display_name": "telecomadm1145",
+        "github_username": "telecomadm1145",
+        "github_url": "https://github.com/telecomadm1145"
+      }
+    },
+    {
+      "type": "fix",
+      "category": "Gameplay",
+      "title": "Keep maps with extreme times from breaking the time display",
+      "repository": "g0v0-team/g0v0",
+      "github_pull_request_id": 52,
+      "github_user": {
+        "display_name": "telecomadm1145",
+        "github_username": "telecomadm1145",
+        "github_url": "https://github.com/telecomadm1145"
+      }
+    },
+    {
+      "type": "add",
+      "category": "Framework",
+      "title": "Add the recording backends for live capture and export",
+      "url": "https://github.com/g0v0-team/g0v0-framework/pull/5",
+      "repository": "g0v0-team/g0v0-framework",
+      "github_pull_request_id": 5,
+      "major": true,
+      "github_user": {
+        "display_name": "telecomadm1145",
+        "github_username": "telecomadm1145",
+        "github_url": "https://github.com/telecomadm1145"
+      }
+    },
+    {
+      "type": "add",
+      "category": "Framework",
+      "title": "Decode video natively and rasterise fonts with FreeType",
+      "repository": "g0v0-team/g0v0-framework",
+      "major": true,
+      "github_user": {
+        "display_name": "telecomadm1145",
+        "github_username": "telecomadm1145",
+        "github_url": "https://github.com/telecomadm1145"
+      }
+    },
+    {
+      "type": "fix",
+      "category": "Framework",
+      "title": "Merge deferred graphics uploads and cache waveform colours",
+      "message": "Deferred storage-buffer writes are coalesced into one upload per frame, per-point waveform colours are cached, and global masking uniforms are only uploaded when a draw needs them.",
+      "url": "https://github.com/g0v0-team/g0v0-framework/pull/4",
+      "repository": "g0v0-team/g0v0-framework",
+      "github_pull_request_id": 4,
+      "github_user": {
+        "display_name": "chenjintang-shrimp",
+        "github_username": "chenjintang-shrimp",
+        "github_url": "https://github.com/chenjintang-shrimp"
+      }
+    },
+    {
+      "type": "misc",
+      "category": "Miscellaneous",
+      "title": "Replace the outdated `SixLabors.ImageSharp` dependency",
+      "message": "Image decoding, colour quantisation and archive buffers are implemented in the framework, so the package is no longer referenced.",
+      "url": "https://github.com/g0v0-team/g0v0/pull/31",
+      "repository": "g0v0-team/g0v0",
+      "github_pull_request_id": 31,
+      "github_user": {
+        "display_name": "CloneWith",
+        "github_username": "CloneWith",
+        "github_url": "https://github.com/CloneWith"
+      }
+    }
+  ]
+}
