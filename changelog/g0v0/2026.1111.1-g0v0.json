@@ -1,0 +1,143 @@
+{
+  "$schema": "../build.schema.json",
+  "version": "2026.1111.1-g0v0",
+  "id": 202611111,
+  "entries": [
+    {
+      "type": "fix",
+      "category": "Online",
+      "title": "Point the official API host at `osu.g0v0.top`",
+      "repository": "g0v0-team/g0v0",
+      "major": true,
+      "github_user": {
+        "display_name": "CloneWith",
+        "github_username": "CloneWith",
+        "github_url": "https://github.com/CloneWith"
+      }
+    },
+    {
+      "type": "fix",
+      "category": "Online",
+      "title": "Ignore web request failures in notifications and error reporting",
+      "url": "https://github.com/g0v0-team/g0v0/pull/15",
+      "repository": "g0v0-team/g0v0",
+      "github_pull_request_id": 15,
+      "major": true,
+      "github_user": {
+        "display_name": "CloneWith",
+        "github_username": "CloneWith",
+        "github_url": "https://github.com/CloneWith"
+      }
+    },
+    {
+      "type": "fix",
+      "category": "Online",
+      "title": "Remove the featured artist filter and disclaimer from the beatmap listing",
+      "repository": "g0v0-team/g0v0",
+      "github_user": {
+        "display_name": "CloneWith",
+        "github_username": "CloneWith",
+        "github_url": "https://github.com/CloneWith"
+      }
+    },
+    {
+      "type": "fix",
+      "category": "Gameplay",
+      "title": "Refine Classic and ScoreV1/V2 compatibility behaviour",
+      "message": "Classic and score mod effects no longer depend on the order the mods are applied in. Note lock and exclusive overlapping spinner input follow stable again, and Classic slider judgement is disabled by default.",
+      "repository": "g0v0-team/g0v0",
+      "github_user": {
+        "display_name": "telecomadm1145",
+        "github_username": "telecomadm1145",
+        "github_url": "https://github.com/telecomadm1145"
+      }
+    },
+    {
+      "type": "fix",
+      "category": "Gameplay",
+      "title": "Fix the star rating shown in the V2 results panel",
+      "repository": "g0v0-team/g0v0",
+      "github_user": {
+        "display_name": "telecomadm1145",
+        "github_username": "telecomadm1145",
+        "github_url": "https://github.com/telecomadm1145"
+      }
+    },
+    {
+      "type": "add",
+      "category": "Performance",
+      "title": "Warn about battery power and limited processor acceleration",
+      "message": "A notice explains that performance may be limited when the game runs on battery or with processor acceleration disabled. Windows fullscreen optimisations are turned off, and the tiered-compilation delay is removed.",
+      "repository": "g0v0-team/g0v0",
+      "github_user": {
+        "display_name": "telecomadm1145",
+        "github_username": "telecomadm1145",
+        "github_url": "https://github.com/telecomadm1145"
+      }
+    },
+    {
+      "type": "fix",
+      "category": "Platform",
+      "title": "Fix iOS builds linking the upstream framework",
+      "message": "The application refused to start on iOS and iPadOS because the build properties file pointed at the upstream framework instead of ours.",
+      "url": "https://github.com/g0v0-team/g0v0/pull/19",
+      "repository": "g0v0-team/g0v0",
+      "github_pull_request_id": 19,
+      "major": true,
+      "github_user": {
+        "display_name": "chenjintang-shrimp",
+        "github_username": "chenjintang-shrimp",
+        "github_url": "https://github.com/chenjintang-shrimp"
+      }
+    },
+    {
+      "type": "fix",
+      "category": "UI",
+      "title": "Show previewed images at their real size regardless of interface scale",
+      "message": "Zooming into an image in the preview overlay no longer changes with the interface scale.",
+      "repository": "g0v0-team/g0v0",
+      "github_user": {
+        "display_name": "CloneWith",
+        "github_username": "CloneWith",
+        "github_url": "https://github.com/CloneWith"
+      }
+    },
+    {
+      "type": "fix",
+      "category": "Changelog",
+      "title": "Centre changelog images and let them take the full width",
+      "repository": "g0v0-team/g0v0",
+      "github_user": {
+        "display_name": "CloneWith",
+        "github_username": "CloneWith",
+        "github_url": "https://github.com/CloneWith"
+      }
+    },
+    {
+      "type": "fix",
+      "category": "Localisation",
+      "title": "Localise the score submission prompts",
+      "repository": "g0v0-team/g0v0",
+      "github_user": {
+        "display_name": "CloneWith",
+        "github_username": "CloneWith",
+        "github_url": "https://github.com/CloneWith"
+      }
+    },
+    {
+      "type": "add",
+      "category": "Framework",
+      "title": "Carry web request failures as their own exception type",
+      "message": "They were handled as unobserved errors in the client and got reported. This PR is aimed at handling them in a different way, reducting noise in user-side logs and server-side observations.\n",
+      "url": "https://github.com/g0v0-team/g0v0-framework/pull/3",
+      "repository": "g0v0-team/g0v0-framework",
+      "github_pull_request_id": 3,
+      "major": true,
+      "github_user": {
+        "display_name": "CloneWith",
+        "github_username": "CloneWith",
+        "github_url": "https://github.com/CloneWith"
+      }
+    }
+  ]
+}

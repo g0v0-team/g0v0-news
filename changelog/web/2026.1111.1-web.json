@@ -1,0 +1,21 @@
+{
+  "$schema": "../build.schema.json",
+  "version": "2026.1111.1-web",
+  "id": 202611113,
+  "entries": [
+    {
+      "type": "add",
+      "category": "Documentation",
+      "title": "Document wiki, changelog and news services",
+      "url": "https://github.com/g0v0-team/g0v0-docs/pull/2",
+      "repository": "g0v0-team/g0v0-docs",
+      "github_pull_request_id": 2,
+      "major": true,
+      "github_user": {
+        "display_name": "CloneWith",
+        "github_username": "CloneWith",
+        "github_url": "https://github.com/CloneWith"
+      }
+    }
+  ]
+}

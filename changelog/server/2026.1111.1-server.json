@@ -1,0 +1,59 @@
+{
+  "$schema": "../build.schema.json",
+  "version": "2026.1111.1-server",
+  "id": 202611112,
+  "entries": [
+    {
+      "type": "add",
+      "category": "Backend",
+      "title": "Serve changelog and news images from the content service",
+      "message": "This enables changelog descriptions and news posts to reference images from their repository.",
+      "url": "https://github.com/g0v0-team/g0v0-server/pull/219",
+      "repository": "g0v0-team/g0v0-server",
+      "github_pull_request_id": 219,
+      "major": true,
+      "github_user": {
+        "display_name": "CloneWith",
+        "github_username": "CloneWith",
+        "github_url": "https://github.com/CloneWith"
+      }
+    },
+    {
+      "type": "add",
+      "category": "Realtime",
+      "title": "Add the `!faq` chat command",
+      "url": "https://github.com/g0v0-team/g0v0.Server.Realtime/pull/3",
+      "repository": "g0v0-team/g0v0.Server.Realtime",
+      "github_pull_request_id": 3,
+      "major": true,
+      "github_user": {
+        "display_name": "CloneWith",
+        "github_username": "CloneWith",
+        "github_url": "https://github.com/CloneWith"
+      }
+    },
+    {
+      "type": "add",
+      "category": "Backend",
+      "title": "Report user, score, team and beatmap counts in the health check",
+      "repository": "g0v0-team/g0v0-server",
+      "github_user": {
+        "display_name": "MingxuanGame",
+        "github_username": "MingxuanGame",
+        "github_url": "https://github.com/MingxuanGame"
+      }
+    },
+    {
+      "type": "add",
+      "category": "Realtime",
+      "title": "Add a health check endpoint",
+      "message": "The same endpoint is added to the stable and common services.",
+      "repository": "g0v0-team/g0v0.Server.Realtime",
+      "github_user": {
+        "display_name": "MingxuanGame",
+        "github_username": "MingxuanGame",
+        "github_url": "https://github.com/MingxuanGame"
+      }
+    }
+  ]
+}
