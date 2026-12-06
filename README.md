@@ -109,7 +109,7 @@ untouched, and any other relative path is resolved against this repository.
       "category": "Client",
       "title": "Spectator mode",
       "message": "Watching a multiplayer room no longer requires a client restart.",
-      "url": "https://github.com/GooGuTeam/g0v0-server/pull/512"
+      "url": "https://github.com/g0v0-team/g0v0-server/pull/512"
     }
   ]
 }
@@ -268,8 +268,8 @@ A build file is the end of a process, and the tools start it from a source: a re
 somebody published, or a range of commits.
 
 ```bash
-uv run python tools/newsctl.py draft --repository GooGuTeam/g0v0-server --release 2026.1009.0-g0v0
-uv run python tools/newsctl.py draft --repository GooGuTeam/g0v0-server \
+uv run python tools/newsctl.py draft --repository g0v0-team/g0v0-server --release 2026.1009.0-g0v0
+uv run python tools/newsctl.py draft --repository g0v0-team/g0v0-server \
     --range 2026.1002.0..2026.1009.0 --repo-path ../g0v0-server
 uv run python tools/newsctl.py show 2026.1009.0-g0v0
 uv run python tools/newsctl.py publish 2026.1009.0-g0v0
@@ -371,7 +371,7 @@ that names a different GitHub.
 
 ```bash
 GITHUB_API_URL=http://127.0.0.1:8766 uv run python tools/newsctl.py draft \
-    --repository GooGuTeam/g0v0-server --release 2026.1030.0-g0v0
+    --repository g0v0-team/g0v0-server --release 2026.1030.0-g0v0
 ```
 
 Without `--clone` or `--fixture` it serves a demo built into the file: one release and one
@@ -432,7 +432,7 @@ key to a build therefore means adding it to the schema first.
 
 ## Reading it locally
 
-The server points at `GooGuTeam/g0v0-news@main` by default. To serve this checkout
+The server points at `g0v0-team/g0v0-news@main` by default. To serve this checkout
 instead, start `tools/fake_api.py` and aim the two base URLs at it:
 
 ```bash

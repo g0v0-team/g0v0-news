@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://raw.githubusercontent.com/GooGuTeam/g0v0-news/main/news/post.schema.json",
+  "$id": "https://raw.githubusercontent.com/g0v0-team/g0v0-news/main/news/post.schema.json",
   "title": "News post front matter",
   "description": "The front matter of a file at news/<year>/<slug>.md, between the two `---` lines. It is YAML, which many editors will not validate from a schema, so the rules here are enforced by the validation script.",
   "type": "object",

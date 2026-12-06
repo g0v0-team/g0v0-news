@@ -3,7 +3,7 @@
     uv run python tools/fake_api.py
     uv run python tools/fake_api.py --clone ../g0v0-server
     GITHUB_API_URL=http://127.0.0.1:8766 uv run python tools/newsctl.py draft \
-        --repository GooGuTeam/g0v0-server --release 2026.1030.0-g0v0
+        --repository g0v0-team/g0v0-server --release 2026.1030.0-g0v0
 
 Two readers around this repository talk to GitHub, and neither can be exercised without it:
 the tools read a release and a range of commits, and the server lists a directory and then
@@ -178,7 +178,7 @@ class Snapshot:
 
 # -- the documents the release and compare routes answer -----------------------------
 
-DEMO_REPOSITORY = "GooGuTeam/g0v0-server"
+DEMO_REPOSITORY = "g0v0-team/g0v0-server"
 DEMO_TAG = "2026.1030.0-g0v0"
 DEMO_BASE = "2026.1009.0-g0v0"
 DEMO_PUBLISHED = "2026-10-30T12:00:00Z"
@@ -191,19 +191,19 @@ DEMO_BODY = """\
 ## What's Changed
 
 ### Features
-* feat(spectator): keep a room open when the host leaves by @CloneWith in https://github.com/GooGuTeam/g0v0-server/pull/512
-* Beatmap downloads resume after a dropped connection by @MoeMachine in https://github.com/GooGuTeam/g0v0-server/pull/509
+* feat(spectator): keep a room open when the host leaves by @CloneWith in https://github.com/g0v0-team/g0v0-server/pull/512
+* Beatmap downloads resume after a dropped connection by @MoeMachine in https://github.com/g0v0-team/g0v0-server/pull/509
 
 ### Breaking changes
-* feat(api)!: drop the `/api/v1` prefix by @CloneWith in https://github.com/GooGuTeam/g0v0-server/pull/520
+* feat(api)!: drop the `/api/v1` prefix by @CloneWith in https://github.com/g0v0-team/g0v0-server/pull/520
 
 ## Bug Fixes
-* fix(api): the changelog no longer 500s on a build with no `users` by @CloneWith in https://github.com/GooGuTeam/g0v0-server/pull/514
+* fix(api): the changelog no longer 500s on a build with no `users` by @CloneWith in https://github.com/g0v0-team/g0v0-server/pull/514
 
 ## New Contributors
-* @newbie made their first contribution in https://github.com/GooGuTeam/g0v0-server/pull/511
+* @newbie made their first contribution in https://github.com/g0v0-team/g0v0-server/pull/511
 
-**Full Changelog**: https://github.com/GooGuTeam/g0v0-server/compare/2026.1009.0-g0v0...2026.1030.0-g0v0
+**Full Changelog**: https://github.com/g0v0-team/g0v0-server/compare/2026.1009.0-g0v0...2026.1030.0-g0v0
 """
 
 # (sha, subject, body, author, login), in the order they landed.
@@ -231,7 +231,7 @@ DEMO_COMMITS: tuple[tuple[str, str, str, str, str | None], ...] = (
     ),
     (
         "4f1c2a7e9b3d5c6a8e0f1b2c3d4e5f6a7b8c9d04",
-        "Merge pull request #514 from GooGuTeam/fix-changelog",
+        "Merge pull request #514 from g0v0-team/fix-changelog",
         "",
         "CloneWith",
         "CloneWith",

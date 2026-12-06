@@ -1,7 +1,7 @@
 """The command line for maintaining this repository.
 
     uv run python tools/newsctl.py status
-    uv run python tools/newsctl.py draft --repository GooGuTeam/g0v0-server --release 2026.1009.0-g0v0
+    uv run python tools/newsctl.py draft --repository g0v0-team/g0v0-server --release 2026.1009.0-g0v0
     uv run python tools/newsctl.py draft --blank --version 2026.1030.0-g0v0
     uv run python tools/newsctl.py entry 2026.1030.0-g0v0 --title "Spectator rooms stay open"
     uv run python tools/newsctl.py show 2026.1009.0-g0v0

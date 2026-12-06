@@ -8,8 +8,8 @@
       "category": "Website",
       "title": "Move the frontend domain to `osu.g0v0.top`",
       "message": "Access to old domains will be redirected there.",
-      "url": "https://github.com/GooGuJiang/gusou-lazer-web/pull/32",
-      "repository": "GooGuJiang/gusou-lazer-web",
+      "url": "https://github.com/g0v0-team/gusou-lazer-web/pull/32",
+      "repository": "g0v0-team/gusou-lazer-web",
       "github_pull_request_id": 32,
       "major": true,
       "github_user": {
@@ -22,8 +22,8 @@
       "type": "fix",
       "category": "Website",
       "title": "Migrate frontend to Next.js",
-      "url": "https://github.com/GooGuJiang/gusou-lazer-web/pull/31",
-      "repository": "GooGuJiang/gusou-lazer-web",
+      "url": "https://github.com/g0v0-team/gusou-lazer-web/pull/31",
+      "repository": "g0v0-team/gusou-lazer-web",
       "github_pull_request_id": 31,
       "major": true,
       "github_user": {
@@ -36,7 +36,7 @@
       "type": "add",
       "category": "Website",
       "title": "Add support for stable client verification callbacks",
-      "repository": "GooGuJiang/gusou-lazer-web",
+      "repository": "g0v0-team/gusou-lazer-web",
       "major": true,
       "github_user": {
         "display_name": "MingxuanGame",
@@ -48,7 +48,7 @@
       "type": "add",
       "category": "Website",
       "title": "Add options for platforms and update streams in the download page",
-      "repository": "GooGuJiang/gusou-lazer-web",
+      "repository": "g0v0-team/gusou-lazer-web",
       "github_user": {
         "display_name": "MingxuanGame",
         "github_username": "MingxuanGame",
@@ -59,7 +59,7 @@
       "type": "add",
       "category": "Documentation",
       "title": "Add `g0v0.Server.Realtime` V2 configuration page",
-      "repository": "GooGuTeam/g0v0-docs",
+      "repository": "g0v0-team/g0v0-docs",
       "major": true,
       "github_user": {
         "display_name": "MingxuanGame",

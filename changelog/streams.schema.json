@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://raw.githubusercontent.com/GooGuTeam/g0v0-news/main/changelog/streams.schema.json",
+  "$id": "https://raw.githubusercontent.com/g0v0-team/g0v0-news/main/changelog/streams.schema.json",
   "title": "Changelog streams",
   "description": "changelog/streams.json. The file may hold the list itself or the same list under a `streams` key.",
   "oneOf": [

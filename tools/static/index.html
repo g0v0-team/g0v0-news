@@ -467,7 +467,7 @@ function newPostForm() {
 
 function newDraftForm() {
   const field = (label, input) => h("div", { class: "field" }, h("label", {}, label), input);
-  const repository = h("input", { type: "text", placeholder: "GooGuTeam/g0v0-server" });
+  const repository = h("input", { type: "text", placeholder: "g0v0-team/g0v0-server" });
   const kind = h("select", {}, h("option", { value: "release" }, "release"), h("option", { value: "range" }, "commit range"));
   const reference = h("input", { type: "text", placeholder: "2026.1009.0-g0v0", value: "" });
   const repoPath = h("input", { type: "text", placeholder: "D:/Projects/g0v0-server (reads the range from a clone)" });

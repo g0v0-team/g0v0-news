@@ -642,7 +642,7 @@ class PublishTests(unittest.TestCase):
             "version": version,
             "stream": stream,
             "generated_at": "2026-10-29 08:00:00 +0000",
-            "sources": [{"kind": "release", "repository": "GooGuTeam/g0v0-server", "reference": "2026.1029.0"}],
+            "sources": [{"kind": "release", "repository": "g0v0-team/g0v0-server", "reference": "2026.1029.0"}],
             "entries": [
                 {
                     "status": "keep",
